@@ -6,3 +6,6 @@ Ensure that the **debuggable** tag is set to false.
 android:debuggable="false"
 </application>
 ````
+
+# Certificate Pinning
+TODO
