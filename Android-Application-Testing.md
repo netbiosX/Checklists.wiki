@@ -6,12 +6,15 @@ Ensure that the **debuggable** tag is set to false.
 android:debuggable="false"
 </application>
 ````
-The allowBackup attributes allows users to copy data off the application. The application should pre
-````
+The application should disallow the creation of backup files as they might contain sensitive information.
+```
 <application
-android:allowBackup="true"
+android:allowBackup="false"
 </application>
 ```
+````
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+````
 
 # Certificate Pinning
 TODO
