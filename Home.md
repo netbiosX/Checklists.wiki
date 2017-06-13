@@ -11,3 +11,5 @@ This wiki aims to centralize all the pentesting checklists for a variety of enga
 [Windows Build Review](https://github.com/netbiosX/Checklists/blob/master/Windows-Build-Review-Checklist.mdown)
 
 [VoIP Checklist](https://github.com/netbiosX/Checklists/blob/master/VoIP%20Checklist.mdown)
+
+[AppLocker Bypass](https://github.com/netbiosX/Checklists/blob/master/AppLocker.md)
