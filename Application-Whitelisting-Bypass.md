@@ -1,5 +1,5 @@
 # Application Whitelisting Bypasses
-TODO
+The purpose of this page is to contain all the technical details regarding bypassing application whitelisting solutions such as software restriction policies, applocker and device guard.
 ## MSIEXEC
 MSIEXEC is a Microsoft utility which can be used to install applications. If MSI files are not blocked by AppLocker then it can allow an attacker to bypass AppLocker executable rules. 
 
