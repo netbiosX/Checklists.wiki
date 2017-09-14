@@ -1,6 +1,6 @@
 Welcome to the Checklists wiki!
 
-![Checklists](http://www.vapro.be/now/c_images/checklijst.jpg)
+![Checklists](http://cdn.discoposse.com/wp-content/uploads/2012/04/checklist.jpg)
 
 This wiki aims to centralize all the pentesting checklists for a variety of engagements.
 
