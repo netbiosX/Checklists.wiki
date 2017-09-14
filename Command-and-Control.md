@@ -1,5 +1,14 @@
 # Website Keyword
 
+This method requires the following elements:
+
+* Metasploit Meterpreter 
+* PowerShell Script
+* Office Macro
+* Website keyword
+
+Metasploit Meterpreter can be used as a command and control tool.
+
 ![](https://pentestlab.files.wordpress.com/2017/09/c2code-powershell-script.png)
 
 ![](https://pentestlab.files.wordpress.com/2017/09/c2code-implant.png)
