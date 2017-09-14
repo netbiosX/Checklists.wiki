@@ -13,3 +13,5 @@ This wiki aims to centralize all the pentesting checklists for a variety of enga
 [VoIP Checklist](https://github.com/netbiosX/Checklists/blob/master/VoIP%20Checklist.mdown)
 
 [AppLocker Bypass](https://github.com/netbiosX/Checklists/blob/master/AppLocker.md)
+
+[Command and Control](https://github.com/netbiosX/Checklists/blob/master/Command%26Control.md)
