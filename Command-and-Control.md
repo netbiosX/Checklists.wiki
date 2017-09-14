@@ -2,7 +2,11 @@
 
 # WebDAV
 
-This method uses the WebDAV protocol and more specifically the display name of **PROPFIND** responses in order to deliver the payload. Since the communication and the delivery of the payload will performed via the **PROPFIND** responses it will not drop anything into disk. On the defense side the svchost.exe process and it is proxy aware.
+This method uses the WebDAV protocol and more specifically the display name attribute of **PROPFIND** responses in order to deliver the payload. The main benefits of using WebDAV as a command and control tool are the following: 
+
+* File less (it doesn't touches the disk)
+* Proxy aware
+* Stealthy (communication is using svchost.exe)
 
 [WebDAVC2](https://github.com/Arno0x/WebDavC2) implements this technique and it will automatically start a WebDAV server and produce three stagers that needs to be executed on the target.
 
